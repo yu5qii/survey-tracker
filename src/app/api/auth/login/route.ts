@@ -1,37 +1,54 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ensureDatabaseReady, prisma } from "@/lib/prisma";
 import {
+  getSessionCookieOptions,
   SESSION_COOKIE_NAME,
   signSessionToken,
   verifyPassword,
 } from "@/lib/auth";
+import { classifyDatabaseError, logRouteError } from "@/lib/db-errors";
 
 export async function POST(request: NextRequest) {
-  await ensureDatabaseReady();
-
   try {
-    const body = await request.json();
-    const email = String(body.email || "").trim().toLowerCase();
-    const password = String(body.password || "");
-
-    if (!email || !password) {
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
       return NextResponse.json(
-        { error: "Email and password are required." },
+        { error: "Invalid JSON request body.", code: "INVALID_JSON" },
         { status: 400 }
       );
     }
 
-    const user = await prisma.user.findUnique({ where: { email } });
-    if (!user || !user.passwordHash || !(await verifyPassword(password, user.passwordHash))) {
+    const payload =
+      body && typeof body === "object" ? (body as Record<string, unknown>) : {};
+    const email = String(payload.email || "").trim().toLowerCase();
+    const password = String(payload.password || "");
+
+    if (!email || !password) {
       return NextResponse.json(
-        { error: "Invalid email or password." },
+        { error: "Email and password are required.", code: "VALIDATION_ERROR" },
+        { status: 400 }
+      );
+    }
+
+    await ensureDatabaseReady();
+
+    const user = await prisma.user.findUnique({ where: { email } });
+    if (
+      !user ||
+      !user.passwordHash ||
+      !(await verifyPassword(password, user.passwordHash))
+    ) {
+      return NextResponse.json(
+        { error: "Invalid email or password.", code: "INVALID_CREDENTIALS" },
         { status: 401 }
       );
     }
 
     if (!user.isActive) {
       return NextResponse.json(
-        { error: "User account is inactive." },
+        { error: "User account is inactive.", code: "ACCOUNT_INACTIVE" },
         { status: 403 }
       );
     }
@@ -63,16 +80,18 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    response.cookies.set(SESSION_COOKIE_NAME, token, {
-      httpOnly: true,
-      sameSite: "lax",
-      path: "/",
-      maxAge: 60 * 60 * 24 * 7,
-    });
+    response.cookies.set(SESSION_COOKIE_NAME, token, getSessionCookieOptions());
 
     return response;
   } catch (err) {
-    console.error("Login error:", err);
-    return NextResponse.json({ error: "Login failed." }, { status: 500 });
+    const classified = classifyDatabaseError(
+      err,
+      "Login failed due to a server error."
+    );
+    logRouteError("POST /api/auth/login", classified, err);
+    return NextResponse.json(
+      { error: classified.message, code: classified.code },
+      { status: classified.status }
+    );
   }
 }

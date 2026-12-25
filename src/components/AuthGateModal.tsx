@@ -59,56 +59,110 @@ export function AuthGateModal({
     await signIn("google", { callbackUrl: "/" });
   }
 
-  async function handleInitialSetup(e: React.FormEvent) {
-    e.preventDefault();
+  async function extractApiError(res: Response, fallback: string): Promise<string> {
+    const statusLabel = res.statusText
+      ? `HTTP ${res.status} ${res.statusText}`
+      : `HTTP ${res.status}`;
+    const contentType = res.headers.get("content-type") || "";
+
+    if (contentType.includes("application/json")) {
+      try {
+        const data = (await res.json()) as { error?: unknown; message?: unknown };
+        const apiMessage =
+          typeof data?.error === "string" && data.error.trim()
+            ? data.error.trim()
+            : typeof data?.message === "string" && data.message.trim()
+              ? data.message.trim()
+              : null;
+
+        if (apiMessage) {
+          return res.status >= 500
+            ? `${apiMessage} (${statusLabel})`
+            : apiMessage;
+        }
+      } catch {
+        return `${fallback} (${statusLabel})`;
+      }
+    } else {
+      try {
+        const text = (await res.text()).trim();
+        if (text && !text.startsWith("<")) {
+          const snippet = text.length > 180 ? `${text.slice(0, 180)}...` : text;
+          return `${snippet} (${statusLabel})`;
+        }
+      } catch {
+        // Fall back to status-based message below
+      }
+    }
+
+    return res.status >= 500
+      ? `Server error (${statusLabel}). Please check server logs.`
+      : `${fallback} (${statusLabel})`;
+  }
+
+  async function submitAuthRequest(
+    url: string,
+    payload: Record<string, unknown>,
+    fallbackError: string,
+    networkErrorMessage: string
+  ) {
     setError(null);
     setLoading(true);
     try {
-      const res = await fetch("/api/auth/setup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          fullName: formatTitleCase(fullName),
-          roleTitle: formatTitleCase(roleTitle),
-          email,
-          phone,
-          password,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        setError(data.error || "Super Admin setup failed.");
+      let res: Response;
+      try {
+        res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+      } catch {
+        setError(networkErrorMessage);
         return;
       }
-      await onAuthenticated();
-    } catch {
-      setError("Network error during initial setup.");
+
+      if (!res.ok) {
+        const message = await extractApiError(res, fallbackError);
+        setError(message);
+        return;
+      }
+
+      try {
+        await onAuthenticated();
+      } catch {
+        setError(
+          "Authentication succeeded, but failed to load your workspace session. Please refresh the page."
+        );
+      }
     } finally {
       setLoading(false);
     }
   }
 
+  async function handleInitialSetup(e: React.FormEvent) {
+    e.preventDefault();
+    await submitAuthRequest(
+      "/api/auth/setup",
+      {
+        fullName: formatTitleCase(fullName),
+        roleTitle: formatTitleCase(roleTitle),
+        email,
+        phone,
+        password,
+      },
+      "Super Admin setup failed.",
+      "Unable to reach the server during initial setup. Check your connection and try again."
+    );
+  }
+
   async function handleCredentialLogin(e: React.FormEvent) {
     e.preventDefault();
-    setError(null);
-    setLoading(true);
-    try {
-      const res = await fetch("/api/auth/login", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        setError(data.error || "Invalid email or password.");
-        return;
-      }
-      await onAuthenticated();
-    } catch {
-      setError("Network error while signing in.");
-    } finally {
-      setLoading(false);
-    }
+    await submitAuthRequest(
+      "/api/auth/login",
+      { email, password },
+      "Sign in failed.",
+      "Unable to reach the server while signing in. Check your connection and try again."
+    );
   }
 
   return (

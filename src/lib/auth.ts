@@ -6,6 +6,16 @@ import { ensureDatabaseReady, prisma } from "./prisma";
 
 export const SESSION_COOKIE_NAME = "surveyops_session";
 
+export function getSessionCookieOptions(maxAge = 60 * 60 * 24 * 7) {
+  return {
+    httpOnly: true,
+    sameSite: "lax" as const,
+    secure: process.env.NODE_ENV === "production",
+    path: "/",
+    maxAge,
+  };
+}
+
 function getJwtSecret(): Uint8Array {
   const secret =
     process.env.AUTH_SECRET || "survey-tracker-enterprise-secret-key-change-in-prod-2026";
