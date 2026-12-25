@@ -1,0 +1,1187 @@
+{
+  "version": "1.0",
+  "exportedAt": "2026-12-13T09:27:50.621Z",
+  "reports": [
+    {
+      "id": 1,
+      "reportRefNumber": "nic19-631",
+      "vehicleNo": "DL1CR6529",
+      "insuredName": "Ashutosh Kumar",
+      "insuredPhoneNo": "9810456712",
+      "dateOfAssignment": "2026-11-24T09:15:31.469Z",
+      "makeOfVehicle": "Maruti Wagon R",
+      "garageName": "Rana Motors",
+      "claimNumber": "NIC-CLM-88412",
+      "insuranceCompany": "National Insurance Co.",
+      "dateOfSurvey": "2026-11-26T09:15:31.469Z",
+      "statusOfReport": "IN_PROGRESS",
+      "tat": 19,
+      "tatOverride": null,
+      "surveyFees": "4850",
+      "reportSubmitDate": null,
+      "additionalInfo": "URGENT: Awaiting supplementary rear bumper bill & GST invoice from Rana Motors",
+      "isUrgentFlag": true,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 42500,
+        "spot_survey_done": true,
+        "workshop_advisor": "Manoj Rana"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.481Z",
+      "updatedAt": "2026-12-13T09:15:31.481Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxep0009toj2rxekz42k",
+          "reportId": 1,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-11-26T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-11-25T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.481Z",
+          "updatedAt": "2026-12-13T09:15:31.481Z"
+        },
+        {
+          "id": "cmxlmoxep000atoj2r1urp0gt",
+          "reportId": 1,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-11-28T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.481Z",
+          "updatedAt": "2026-12-13T09:15:31.481Z"
+        },
+        {
+          "id": "cmxlmoxep000btoj2rppk05b8",
+          "reportId": 1,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-01T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.481Z",
+          "updatedAt": "2026-12-13T09:15:31.481Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 2,
+      "reportRefNumber": "uii26-104",
+      "vehicleNo": "DL3CAF8812",
+      "insuredName": "Vikram Malhotra",
+      "insuredPhoneNo": "9811229901",
+      "dateOfAssignment": "2026-12-02T09:15:31.469Z",
+      "makeOfVehicle": "Hyundai Creta",
+      "garageName": "Elroy Hyundai",
+      "claimNumber": "Suresh Nair / CLM-9041",
+      "insuranceCompany": "United India Insurance",
+      "dateOfSurvey": "2026-12-04T09:15:31.469Z",
+      "statusOfReport": "SURVEY_DONE",
+      "tat": 11,
+      "tatOverride": null,
+      "surveyFees": "6200",
+      "reportSubmitDate": null,
+      "additionalInfo": "Re-inspection photos uploaded; waiting final invoice sign-off",
+      "isUrgentFlag": true,
+      "customFields": {
+        "policy_type": "Bumper-to-Bumper",
+        "estimate_amount": 118000,
+        "spot_survey_done": true,
+        "workshop_advisor": "Rakesh Gupta"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.495Z",
+      "updatedAt": "2026-12-13T09:15:31.495Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxew000ctoj2wup4vfj4",
+          "reportId": 2,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-12-04T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-12-03T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.495Z",
+          "updatedAt": "2026-12-13T09:15:31.495Z"
+        },
+        {
+          "id": "cmxlmoxew000dtoj25pqq86gp",
+          "reportId": 2,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-12-06T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-12-05T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.495Z",
+          "updatedAt": "2026-12-13T09:15:31.495Z"
+        },
+        {
+          "id": "cmxlmoxew000etoj2ntquwgz4",
+          "reportId": 2,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-09T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.495Z",
+          "updatedAt": "2026-12-13T09:15:31.495Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 3,
+      "reportRefNumber": "nia26-219",
+      "vehicleNo": "HR26DK4501",
+      "insuredName": "Priya Sharma",
+      "insuredPhoneNo": "9910034811",
+      "dateOfAssignment": "2026-11-19T09:15:31.469Z",
+      "makeOfVehicle": "Honda City ZX",
+      "garageName": "Capital Honda",
+      "claimNumber": "NIA-2026-44109",
+      "insuranceCompany": "New India Assurance",
+      "dateOfSurvey": "2026-11-21T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 8,
+      "tatOverride": null,
+      "surveyFees": "5500",
+      "reportSubmitDate": "2026-11-27T09:15:31.469Z",
+      "additionalInfo": "Bill submitted & NEFT approved",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 76400,
+        "spot_survey_done": true,
+        "workshop_advisor": "Amit Chauhan"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.499Z",
+      "updatedAt": "2026-12-13T09:15:31.499Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxf0000ftoj27b1prt7j",
+          "reportId": 3,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-11-21T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-11-20T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.499Z",
+          "updatedAt": "2026-12-13T09:15:31.499Z"
+        },
+        {
+          "id": "cmxlmoxf0000gtoj275tedjfy",
+          "reportId": 3,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-11-23T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-11-22T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.499Z",
+          "updatedAt": "2026-12-13T09:15:31.499Z"
+        },
+        {
+          "id": "cmxlmoxf0000htoj236dqjbnu",
+          "reportId": 3,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-11-26T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-11-27T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.499Z",
+          "updatedAt": "2026-12-13T09:15:31.499Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 4,
+      "reportRefNumber": "oic26-088",
+      "vehicleNo": "UP16BT9920",
+      "insuredName": "Rajesh Verma",
+      "insuredPhoneNo": "9899412300",
+      "dateOfAssignment": "2026-12-09T09:15:31.469Z",
+      "makeOfVehicle": "Tata Nexon EV",
+      "garageName": "Sagar Motors",
+      "claimNumber": "OIC-EV-11290",
+      "insuranceCompany": "Oriental Insurance",
+      "dateOfSurvey": "2026-12-14T09:15:31.469Z",
+      "statusOfReport": "PENDING",
+      "tat": 4,
+      "tatOverride": null,
+      "surveyFees": "7400",
+      "reportSubmitDate": null,
+      "additionalInfo": "Battery tray inspection scheduled with OEM technician",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Comprehensive",
+        "estimate_amount": 185000,
+        "spot_survey_done": false,
+        "workshop_advisor": "Nitin Tiwari"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.503Z",
+      "updatedAt": "2026-12-13T09:15:31.503Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxf4000itoj2bpzd09tv",
+          "reportId": 4,
+          "title": "Photos Uploaded",
+          "completed": false,
+          "dueDate": "2026-12-11T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.503Z",
+          "updatedAt": "2026-12-13T09:15:31.503Z"
+        },
+        {
+          "id": "cmxlmoxf4000jtoj2afhs2jgc",
+          "reportId": 4,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-12-13T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.503Z",
+          "updatedAt": "2026-12-13T09:15:31.503Z"
+        },
+        {
+          "id": "cmxlmoxf4000ktoj2o5vyo7fr",
+          "reportId": 4,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-16T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.503Z",
+          "updatedAt": "2026-12-13T09:15:31.503Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 5,
+      "reportRefNumber": "icici26-342",
+      "vehicleNo": "DL8CAU1145",
+      "insuredName": "Sneha Kapoor",
+      "insuredPhoneNo": "9811776521",
+      "dateOfAssignment": "2026-12-11T09:15:31.469Z",
+      "makeOfVehicle": "Kia Seltos",
+      "garageName": "Frontier Kia",
+      "claimNumber": "MOT09812344",
+      "insuranceCompany": "ICICI Lombard",
+      "dateOfSurvey": "2026-12-13T09:15:31.469Z",
+      "statusOfReport": "IN_PROGRESS",
+      "tat": 2,
+      "tatOverride": null,
+      "surveyFees": "5800",
+      "reportSubmitDate": null,
+      "additionalInfo": "Front fender & headlamp assembly approval in progress",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 64000,
+        "spot_survey_done": true,
+        "workshop_advisor": "Harpreet Singh"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.507Z",
+      "updatedAt": "2026-12-13T09:15:31.507Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxf7000ltoj25m5vzzc6",
+          "reportId": 5,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-12-13T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-12-12T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.507Z",
+          "updatedAt": "2026-12-13T09:15:31.507Z"
+        },
+        {
+          "id": "cmxlmoxf7000mtoj2gefhfp1b",
+          "reportId": 5,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-12-15T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.507Z",
+          "updatedAt": "2026-12-13T09:15:31.507Z"
+        },
+        {
+          "id": "cmxlmoxf7000ntoj2f6tbf8jp",
+          "reportId": 5,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-18T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.507Z",
+          "updatedAt": "2026-12-13T09:15:31.507Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 6,
+      "reportRefNumber": "hdfc26-517",
+      "vehicleNo": "HR51BL7732",
+      "insuredName": "Mohit Bansal",
+      "insuredPhoneNo": "9871123490",
+      "dateOfAssignment": "2026-11-26T09:15:31.469Z",
+      "makeOfVehicle": "Mahindra XUV700",
+      "garageName": "Koncept Mahindra",
+      "claimNumber": "C23002600981",
+      "insuranceCompany": "HDFC ERGO",
+      "dateOfSurvey": "2026-11-29T09:15:31.469Z",
+      "statusOfReport": "ON_HOLD",
+      "tat": 17,
+      "tatOverride": null,
+      "surveyFees": "8200",
+      "reportSubmitDate": null,
+      "additionalInfo": "HOLD: Driving license verification pending from RTO portal",
+      "isUrgentFlag": true,
+      "customFields": {
+        "policy_type": "Comprehensive",
+        "estimate_amount": 215000,
+        "spot_survey_done": true,
+        "workshop_advisor": "Sandeep Yadav"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.510Z",
+      "updatedAt": "2026-12-13T09:15:31.510Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfb000otoj24yh3rjv6",
+          "reportId": 6,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-11-28T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-11-27T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.510Z",
+          "updatedAt": "2026-12-13T09:15:31.510Z"
+        },
+        {
+          "id": "cmxlmoxfb000ptoj22twq6nt4",
+          "reportId": 6,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-11-30T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.510Z",
+          "updatedAt": "2026-12-13T09:15:31.510Z"
+        },
+        {
+          "id": "cmxlmoxfb000qtoj25qzxnw1s",
+          "reportId": 6,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-03T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.510Z",
+          "updatedAt": "2026-12-13T09:15:31.510Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 7,
+      "reportRefNumber": "nic26-702",
+      "vehicleNo": "DL4CNC5510",
+      "insuredName": "Ritu Agarwal",
+      "insuredPhoneNo": "9810998812",
+      "dateOfAssignment": "2026-12-04T09:15:31.469Z",
+      "makeOfVehicle": "Maruti Swift VXi",
+      "garageName": "Competent Automobiles",
+      "claimNumber": "NIC-2026-7712",
+      "insuranceCompany": "National Insurance Co.",
+      "dateOfSurvey": "2026-12-06T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 6,
+      "tatOverride": null,
+      "surveyFees": "3900",
+      "reportSubmitDate": "2026-12-10T09:15:31.469Z",
+      "additionalInfo": "Discharged cleanly within 6 days",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 28900,
+        "spot_survey_done": true,
+        "workshop_advisor": "Deepak Kumar"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.514Z",
+      "updatedAt": "2026-12-13T09:15:31.514Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfe000rtoj2pf9x887g",
+          "reportId": 7,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-12-06T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-12-05T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.514Z",
+          "updatedAt": "2026-12-13T09:15:31.514Z"
+        },
+        {
+          "id": "cmxlmoxfe000stoj2wnc233k6",
+          "reportId": 7,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-12-08T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-12-07T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.514Z",
+          "updatedAt": "2026-12-13T09:15:31.514Z"
+        },
+        {
+          "id": "cmxlmoxfe000ttoj2fqwz92k5",
+          "reportId": 7,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-12-11T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-12-10T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.514Z",
+          "updatedAt": "2026-12-13T09:15:31.514Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 8,
+      "reportRefNumber": "bajaj26-118",
+      "vehicleNo": "DL10SA3389",
+      "insuredName": "Karanveer Singh",
+      "insuredPhoneNo": "9818234561",
+      "dateOfAssignment": "2026-12-12T09:15:31.469Z",
+      "makeOfVehicle": "Toyota Innova Hycross",
+      "garageName": "Galaxy Toyota",
+      "claimNumber": "OC-26-1102-1801",
+      "insuranceCompany": "Bajaj Allianz",
+      "dateOfSurvey": "2026-12-14T09:15:31.469Z",
+      "statusOfReport": "PENDING",
+      "tat": 1,
+      "tatOverride": null,
+      "surveyFees": "7900",
+      "reportSubmitDate": null,
+      "additionalInfo": "Cashless request opened; schedule morning inspection",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Bumper-to-Bumper",
+        "estimate_amount": 142000,
+        "spot_survey_done": false,
+        "workshop_advisor": "Pankaj Arora"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.517Z",
+      "updatedAt": "2026-12-13T09:15:31.517Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfi000utoj25qanf4yr",
+          "reportId": 8,
+          "title": "Photos Uploaded",
+          "completed": false,
+          "dueDate": "2026-12-14T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.517Z",
+          "updatedAt": "2026-12-13T09:15:31.517Z"
+        },
+        {
+          "id": "cmxlmoxfi000vtoj2skn6exp7",
+          "reportId": 8,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-12-16T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.517Z",
+          "updatedAt": "2026-12-13T09:15:31.517Z"
+        },
+        {
+          "id": "cmxlmoxfi000wtoj254dxr2uz",
+          "reportId": 8,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-19T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.517Z",
+          "updatedAt": "2026-12-13T09:15:31.517Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 9,
+      "reportRefNumber": "uii26-061",
+      "vehicleNo": "UP14FT7821",
+      "insuredName": "Meenakshi Iyer",
+      "insuredPhoneNo": "9958123900",
+      "dateOfAssignment": "2026-11-05T09:15:31.469Z",
+      "makeOfVehicle": "Maruti Baleno Alpha",
+      "garageName": "Rana Motors",
+      "claimNumber": "UII-2026-061",
+      "insuranceCompany": "United India Insurance",
+      "dateOfSurvey": "2026-11-07T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 7,
+      "tatOverride": null,
+      "surveyFees": "4200",
+      "reportSubmitDate": "2026-11-12T09:15:31.469Z",
+      "additionalInfo": "Final report submitted & fee settled",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Comprehensive",
+        "estimate_amount": 33500,
+        "spot_survey_done": true,
+        "workshop_advisor": "Manoj Rana"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.521Z",
+      "updatedAt": "2026-12-13T09:15:31.521Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfl000xtoj2vi0e5ekv",
+          "reportId": 9,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-11-07T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-11-06T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.521Z",
+          "updatedAt": "2026-12-13T09:15:31.521Z"
+        },
+        {
+          "id": "cmxlmoxfl000ytoj2ijwaawsz",
+          "reportId": 9,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-11-09T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-11-08T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.521Z",
+          "updatedAt": "2026-12-13T09:15:31.521Z"
+        },
+        {
+          "id": "cmxlmoxfl000ztoj2g4ag2ear",
+          "reportId": 9,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-11-12T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-11-12T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.521Z",
+          "updatedAt": "2026-12-13T09:15:31.521Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 10,
+      "reportRefNumber": "nia26-144",
+      "vehicleNo": "DL9CAS4408",
+      "insuredName": "Sanjay Choudhary",
+      "insuredPhoneNo": "9810332219",
+      "dateOfAssignment": "2026-10-29T09:15:31.469Z",
+      "makeOfVehicle": "Hyundai i20 Sportz",
+      "garageName": "Elroy Hyundai",
+      "claimNumber": "Sanjay Choudhary",
+      "insuranceCompany": "New India Assurance",
+      "dateOfSurvey": "2026-10-31T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 8,
+      "tatOverride": null,
+      "surveyFees": "4100",
+      "reportSubmitDate": "2026-11-06T09:15:31.469Z",
+      "additionalInfo": "Legacy claim reference recorded under insured name",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 41200,
+        "spot_survey_done": true,
+        "workshop_advisor": "Rakesh Gupta"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.524Z",
+      "updatedAt": "2026-12-13T09:15:31.524Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfo0010toj2k7eijxud",
+          "reportId": 10,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-10-31T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-10-30T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.524Z",
+          "updatedAt": "2026-12-13T09:15:31.524Z"
+        },
+        {
+          "id": "cmxlmoxfo0011toj2y3u9v35t",
+          "reportId": 10,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-11-02T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-11-01T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.524Z",
+          "updatedAt": "2026-12-13T09:15:31.524Z"
+        },
+        {
+          "id": "cmxlmoxfo0012toj27kcx93yi",
+          "reportId": 10,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-11-05T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-11-06T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.524Z",
+          "updatedAt": "2026-12-13T09:15:31.524Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 11,
+      "reportRefNumber": "icici26-289",
+      "vehicleNo": "HR26EL9012",
+      "insuredName": "Neha Bhatia",
+      "insuredPhoneNo": "9811445566",
+      "dateOfAssignment": "2026-10-08T09:15:31.469Z",
+      "makeOfVehicle": "Skoda Kushaq",
+      "garageName": "Zedex Skoda",
+      "claimNumber": "MOT09755210",
+      "insuranceCompany": "ICICI Lombard",
+      "dateOfSurvey": "2026-10-10T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 8,
+      "tatOverride": null,
+      "surveyFees": "6900",
+      "reportSubmitDate": "2026-10-16T09:15:31.469Z",
+      "additionalInfo": "Completed with salvage deduction",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 98000,
+        "spot_survey_done": true,
+        "workshop_advisor": "Vishal Sood"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.527Z",
+      "updatedAt": "2026-12-13T09:15:31.527Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfr0013toj2y6g2344d",
+          "reportId": 11,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-10-10T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-10-09T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.527Z",
+          "updatedAt": "2026-12-13T09:15:31.527Z"
+        },
+        {
+          "id": "cmxlmoxfr0014toj29ac3hpck",
+          "reportId": 11,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-10-12T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-10-11T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.527Z",
+          "updatedAt": "2026-12-13T09:15:31.527Z"
+        },
+        {
+          "id": "cmxlmoxfr0015toj2fa2j2b8y",
+          "reportId": 11,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-10-15T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-10-16T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.527Z",
+          "updatedAt": "2026-12-13T09:15:31.527Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 12,
+      "reportRefNumber": "hdfc26-490",
+      "vehicleNo": "DL2CAT6180",
+      "insuredName": "Gaurav Tandon",
+      "insuredPhoneNo": "9871880011",
+      "dateOfAssignment": "2026-12-07T09:15:31.469Z",
+      "makeOfVehicle": "Volkswagen Virtus",
+      "garageName": "Frontier VW",
+      "claimNumber": "C23002601102",
+      "insuranceCompany": "HDFC ERGO",
+      "dateOfSurvey": "2026-12-09T09:15:31.469Z",
+      "statusOfReport": "SURVEY_DONE",
+      "tat": 6,
+      "tatOverride": null,
+      "surveyFees": "5950",
+      "reportSubmitDate": null,
+      "additionalInfo": "Final bill uploaded by garage, awaiting surveyor assessment",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Bumper-to-Bumper",
+        "estimate_amount": 84500,
+        "spot_survey_done": true,
+        "workshop_advisor": "Tarun Gill"
+      },
+      "assignedToUserId": "cmxlmoxdq0003toj21rj9ha3j",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.530Z",
+      "updatedAt": "2026-12-13T09:15:31.530Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfv0016toj26dgajki1",
+          "reportId": 12,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-12-09T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-12-08T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.530Z",
+          "updatedAt": "2026-12-13T09:15:31.530Z"
+        },
+        {
+          "id": "cmxlmoxfv0017toj2rmxk35fe",
+          "reportId": 12,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-12-11T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-12-10T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.530Z",
+          "updatedAt": "2026-12-13T09:15:31.530Z"
+        },
+        {
+          "id": "cmxlmoxfv0018toj2bofl1ly5",
+          "reportId": 12,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-14T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.530Z",
+          "updatedAt": "2026-12-13T09:15:31.530Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0003toj21rj9ha3j",
+        "fullName": "Ananya Verma",
+        "email": "ananya@surveyops.in"
+      }
+    },
+    {
+      "id": 13,
+      "reportRefNumber": "oic26-119",
+      "vehicleNo": "DL7CQ1904",
+      "insuredName": "Farhan Siddiqui",
+      "insuredPhoneNo": "9818007722",
+      "dateOfAssignment": "2026-09-12T09:15:31.469Z",
+      "makeOfVehicle": "Maruti Ertiga ZXi",
+      "garageName": "DD Motors",
+      "claimNumber": "OIC-2026-119",
+      "insuranceCompany": "Oriental Insurance",
+      "dateOfSurvey": "2026-09-14T09:15:31.469Z",
+      "statusOfReport": "COMPLETED",
+      "tat": 8,
+      "tatOverride": null,
+      "surveyFees": "4600",
+      "reportSubmitDate": "2026-09-20T09:15:31.469Z",
+      "additionalInfo": "Closed & archived Q3 batch",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Comprehensive",
+        "estimate_amount": 51000,
+        "spot_survey_done": true,
+        "workshop_advisor": "Kunal Jain"
+      },
+      "assignedToUserId": "cmxlmoxdq0002toj2pyfti2pn",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.533Z",
+      "updatedAt": "2026-12-13T09:15:31.533Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxfy0019toj2r788sxzl",
+          "reportId": 13,
+          "title": "Photos Uploaded",
+          "completed": true,
+          "dueDate": "2026-09-14T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": "2026-09-13T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.533Z",
+          "updatedAt": "2026-12-13T09:15:31.533Z"
+        },
+        {
+          "id": "cmxlmoxfy001atoj2oy7ex41m",
+          "reportId": 13,
+          "title": "Estimate Received",
+          "completed": true,
+          "dueDate": "2026-09-16T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": "2026-09-15T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.533Z",
+          "updatedAt": "2026-12-13T09:15:31.533Z"
+        },
+        {
+          "id": "cmxlmoxfy001btoj22h79llxz",
+          "reportId": 13,
+          "title": "Final Report Drafted",
+          "completed": true,
+          "dueDate": "2026-09-19T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": "2026-09-20T09:15:31.469Z",
+          "createdAt": "2026-12-13T09:15:31.533Z",
+          "updatedAt": "2026-12-13T09:15:31.533Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0002toj2pyfti2pn",
+        "fullName": "Rahul Sharma",
+        "email": "rahul@surveyops.in"
+      }
+    },
+    {
+      "id": 14,
+      "reportRefNumber": "bajaj26-091",
+      "vehicleNo": "UP16CR2240",
+      "insuredName": "Pooja Deshmukh",
+      "insuredPhoneNo": "9810771122",
+      "dateOfAssignment": "2026-12-13T09:15:31.469Z",
+      "makeOfVehicle": "MG Hector Plus",
+      "garageName": "MG Motor Noida",
+      "claimNumber": "OC-26-1102-1990",
+      "insuranceCompany": "Bajaj Allianz",
+      "dateOfSurvey": "2026-12-15T09:15:31.469Z",
+      "statusOfReport": "PENDING",
+      "tat": 0,
+      "tatOverride": null,
+      "surveyFees": "6500",
+      "reportSubmitDate": null,
+      "additionalInfo": "New assignment logged by Data Entry",
+      "isUrgentFlag": false,
+      "customFields": {
+        "policy_type": "Zero Dep",
+        "estimate_amount": 92000,
+        "spot_survey_done": false,
+        "workshop_advisor": "Rohit Negi"
+      },
+      "assignedToUserId": "cmxlmoxdq0004toj2dgs63pqz",
+      "deletedAt": null,
+      "deletedById": null,
+      "deleteReason": null,
+      "createdAt": "2026-12-13T09:15:31.536Z",
+      "updatedAt": "2026-12-13T09:27:50.374Z",
+      "checklists": [
+        {
+          "id": "cmxlmoxg1001ctoj2x9je5g6b",
+          "reportId": 14,
+          "title": "Photos Uploaded",
+          "completed": false,
+          "dueDate": "2026-12-15T09:15:31.469Z",
+          "sortOrder": 1,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.536Z",
+          "updatedAt": "2026-12-13T09:15:31.536Z"
+        },
+        {
+          "id": "cmxlmoxg1001dtoj25g3uawiw",
+          "reportId": 14,
+          "title": "Estimate Received",
+          "completed": false,
+          "dueDate": "2026-12-17T09:15:31.469Z",
+          "sortOrder": 2,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.536Z",
+          "updatedAt": "2026-12-13T09:15:31.536Z"
+        },
+        {
+          "id": "cmxlmoxg1001etoj2c0lz8h3y",
+          "reportId": 14,
+          "title": "Final Report Drafted",
+          "completed": false,
+          "dueDate": "2026-12-20T09:15:31.469Z",
+          "sortOrder": 3,
+          "completedAt": null,
+          "createdAt": "2026-12-13T09:15:31.536Z",
+          "updatedAt": "2026-12-13T09:15:31.536Z"
+        }
+      ],
+      "assignedToUser": {
+        "id": "cmxlmoxdq0004toj2dgs63pqz",
+        "fullName": "Deepak Joshi",
+        "email": "entry@surveyops.in"
+      }
+    }
+  ],
+  "customFields": [
+    {
+      "id": "cmxlmoxe20005toj2cmitko5n",
+      "key": "estimate_amount",
+      "label": "Repair Estimate",
+      "fieldType": "CURRENCY",
+      "options": [],
+      "isRequired": false,
+      "showInGrid": true,
+      "sortOrder": 1,
+      "createdAt": "2026-12-13T09:15:31.466Z",
+      "updatedAt": "2026-12-13T09:15:31.466Z"
+    },
+    {
+      "id": "cmxlmoxe20006toj2f5v23vrg",
+      "key": "policy_type",
+      "label": "Policy Cover",
+      "fieldType": "DROPDOWN",
+      "options": [
+        "Zero Dep",
+        "Comprehensive",
+        "Third Party",
+        "Bumper-to-Bumper"
+      ],
+      "isRequired": false,
+      "showInGrid": true,
+      "sortOrder": 2,
+      "createdAt": "2026-12-13T09:15:31.466Z",
+      "updatedAt": "2026-12-13T09:15:31.466Z"
+    },
+    {
+      "id": "cmxlmoxe20007toj2uk8p62h7",
+      "key": "spot_survey_done",
+      "label": "Spot Photos Verified",
+      "fieldType": "CHECKBOX",
+      "options": [],
+      "isRequired": false,
+      "showInGrid": true,
+      "sortOrder": 3,
+      "createdAt": "2026-12-13T09:15:31.466Z",
+      "updatedAt": "2026-12-13T09:15:31.466Z"
+    },
+    {
+      "id": "cmxlmoxe20008toj27dh8ii1s",
+      "key": "workshop_advisor",
+      "label": "Service Advisor",
+      "fieldType": "TEXT",
+      "options": [],
+      "isRequired": false,
+      "showInGrid": false,
+      "sortOrder": 4,
+      "createdAt": "2026-12-13T09:15:31.466Z",
+      "updatedAt": "2026-12-13T09:15:31.466Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "cmxlmoxg3001ftoj27k55ln4a",
+      "reportId": 1,
+      "authorId": "cmxlmoxdq0001toj2pkakf07w",
+      "content": "@rahul SLA exceeded 15 days on nic19-631. Please escalate GST invoice with Rana Motors today.",
+      "isPinnedAlert": true,
+      "mentionedUserIds": [
+        "cmxlmoxdq0002toj2pyfti2pn"
+      ],
+      "createdAt": "2026-12-13T09:15:31.539Z",
+      "updatedAt": "2026-12-13T09:15:31.539Z"
+    },
+    {
+      "id": "cmxlmoxg3001gtoj2ukomoqyt",
+      "reportId": 2,
+      "authorId": "cmxlmoxdq0002toj2pyfti2pn",
+      "content": "Completed re-inspection at Elroy Hyundai. @kavita.mgr please review paint booth labour approval.",
+      "isPinnedAlert": false,
+      "mentionedUserIds": [
+        "cmxlmoxdq0001toj2pkakf07w"
+      ],
+      "createdAt": "2026-12-13T09:15:31.539Z",
+      "updatedAt": "2026-12-13T09:15:31.539Z"
+    },
+    {
+      "id": "cmxlmoxg3001htoj2y4n56laq",
+      "reportId": 6,
+      "authorId": "cmxlmoxdq0003toj21rj9ha3j",
+      "content": "CRITICAL HOLD: Insured driving license endorsement mismatch flagged; @arjun.admin notified.",
+      "isPinnedAlert": true,
+      "mentionedUserIds": [
+        "cmxlmoxdp0000toj2qygye6uo"
+      ],
+      "createdAt": "2026-12-13T09:15:31.539Z",
+      "updatedAt": "2026-12-13T09:15:31.539Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "cmxlmoxg6001itoj285kyvzu9",
+      "reportId": 2,
+      "userId": "cmxlmoxdp0000toj2qygye6uo",
+      "title": "Follow up with Elroy Hyundai for repair bill (uii26-104)",
+      "dueAt": "2026-12-13T09:15:31.469Z",
+      "isCompleted": false,
+      "isDismissed": false,
+      "emailSent": false,
+      "createdAt": "2026-12-13T09:15:31.542Z",
+      "updatedAt": "2026-12-13T09:15:31.542Z"
+    },
+    {
+      "id": "cmxlmoxg6001jtoj2va6rru52",
+      "reportId": 1,
+      "userId": "cmxlmoxdq0002toj2pyfti2pn",
+      "title": "Call Rana Motors for nic19-631 supplementary bill",
+      "dueAt": "2026-12-13T11:15:31.469Z",
+      "isCompleted": false,
+      "isDismissed": false,
+      "emailSent": false,
+      "createdAt": "2026-12-13T09:15:31.542Z",
+      "updatedAt": "2026-12-13T09:15:31.542Z"
+    },
+    {
+      "id": "cmxlmoxg6001ktoj2cfdicekk",
+      "reportId": 4,
+      "userId": "cmxlmoxdq0003toj21rj9ha3j",
+      "title": "Attend Tata Nexon EV battery inspection at Sagar Motors",
+      "dueAt": "2026-12-14T09:15:31.469Z",
+      "isCompleted": false,
+      "isDismissed": false,
+      "emailSent": false,
+      "createdAt": "2026-12-13T09:15:31.542Z",
+      "updatedAt": "2026-12-13T09:15:31.542Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "cmxlmoxdp0000toj2qygye6uo",
+      "email": "admin@surveyops.in",
+      "username": "arjun.admin",
+      "fullName": "Arjun Mehta",
+      "roleTitle": "Managing Director · Super Admin",
+      "clearanceLevel": 4
+    },
+    {
+      "id": "cmxlmoxdq0001toj2pkakf07w",
+      "email": "manager@surveyops.in",
+      "username": "kavita.mgr",
+      "fullName": "Kavita Nair",
+      "roleTitle": "Regional Claims Manager",
+      "clearanceLevel": 3
+    },
+    {
+      "id": "cmxlmoxdq0002toj2pyfti2pn",
+      "email": "rahul@surveyops.in",
+      "username": "rahul",
+      "fullName": "Rahul Sharma",
+      "roleTitle": "Senior Motor Surveyor",
+      "clearanceLevel": 2
+    },
+    {
+      "id": "cmxlmoxdq0003toj21rj9ha3j",
+      "email": "ananya@surveyops.in",
+      "username": "ananya",
+      "fullName": "Ananya Verma",
+      "roleTitle": "Field Surveyor",
+      "clearanceLevel": 2
+    },
+    {
+      "id": "cmxlmoxdq0004toj2dgs63pqz",
+      "email": "entry@surveyops.in",
+      "username": "deepak.entry",
+      "fullName": "Deepak Joshi",
+      "roleTitle": "Back-Office Data Coordinator",
+      "clearanceLevel": 1
+    }
+  ]
+}

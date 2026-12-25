@@ -1,0 +1,258 @@
+// Prisma Schema for Insurance & Vehicle Survey Report Tracker
+// PostgreSQL relational schema with JSONB dynamic custom fields, RBAC clearance support,
+// soft-delete archive, contextual notes, reminders, audit trail, and backups.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ReportStatus {
+  PENDING
+  IN_PROGRESS
+  SURVEY_DONE
+  COMPLETED
+  ON_HOLD
+}
+
+enum CustomFieldType {
+  TEXT
+  NUMBER
+  CURRENCY
+  DATE
+  DROPDOWN
+  CHECKBOX
+}
+
+enum NotificationType {
+  REMINDER_DUE
+  MENTION
+  TASK_ASSIGNED
+  SLA_OVERDUE
+  SYSTEM
+}
+
+model User {
+  id                  String    @id @default(cuid())
+  email               String    @unique
+  username            String    @unique
+  passwordHash        String?
+  fullName            String
+  roleTitle           String
+  clearanceLevel      Int       @default(1) // 1: Data Entry, 2: Surveyor, 3: Manager, 4: Super Admin
+  phone               String?
+  avatarUrl           String?
+  isActive            Boolean   @default(true)
+  isProfileComplete   Boolean   @default(true)
+  googleId            String?   @unique
+  googleEmail         String?
+  googleAccessToken   String?
+  googleRefreshToken  String?
+  tokenExpiry         DateTime?
+  gmailConnected      Boolean   @default(false)
+  notifyOverdueEmail  Boolean   @default(true)
+  notifyUpcomingEmail Boolean   @default(true)
+  notifyMentionsEmail Boolean   @default(true)
+  notifyInAppPopups   Boolean   @default(true)
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  assignedReports SurveyReport[] @relation("AssignedReports")
+  notes           Note[]
+  calendarNotes   CalendarNote[]
+  reminders       Reminder[]
+  notifications   Notification[]
+  auditLogs       AuditLog[]
+  backupsCreated  BackupRecord[]
+
+  @@index([clearanceLevel])
+}
+
+model SurveyReport {
+  id               Int          @id @default(autoincrement())
+  reportRefNumber  String       @unique
+  vehicleNo        String
+  insuredName      String
+  insuredPhoneNo   String?
+  dateOfAssignment DateTime
+  makeOfVehicle    String
+  garageName       String
+  claimNumber      String?
+  insuranceCompany String
+  dateOfSurvey     DateTime?
+  statusOfReport   ReportStatus @default(PENDING)
+  tat              Int          @default(0)
+  tatOverride      Int?
+  surveyFees       Decimal      @default(0) @db.Decimal(12, 2)
+  reportSubmitDate DateTime?
+  additionalInfo   String?
+  isUrgentFlag     Boolean      @default(false)
+  customFields     Json         @default("{}") @db.JsonB
+  assignedToUserId String?
+  assignedToUser   User?        @relation("AssignedReports", fields: [assignedToUserId], references: [id], onDelete: SetNull)
+
+  deletedAt    DateTime?
+  deletedById  String?
+  deleteReason String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  notes         Note[]
+  reminders     Reminder[]
+  checklists    TaskChecklistItem[]
+  auditLogs     AuditLog[]
+  notifications Notification[]
+
+  @@index([dateOfAssignment])
+  @@index([reportSubmitDate])
+  @@index([statusOfReport])
+  @@index([insuranceCompany])
+  @@index([garageName])
+  @@index([assignedToUserId])
+  @@index([deletedAt])
+}
+
+model TaskChecklistItem {
+  id          String       @id @default(cuid())
+  reportId    Int
+  report      SurveyReport @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  title       String
+  completed   Boolean      @default(false)
+  dueDate     DateTime?
+  sortOrder   Int          @default(0)
+  completedAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  @@index([reportId])
+}
+
+model Note {
+  id               String       @id @default(cuid())
+  reportId         Int
+  report           SurveyReport @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  authorId         String
+  author           User         @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  content          String
+  isPinnedAlert    Boolean      @default(false)
+  mentionedUserIds Json         @default("[]") @db.JsonB
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+
+  @@index([reportId])
+}
+
+model Reminder {
+  id          String       @id @default(cuid())
+  reportId    Int
+  report      SurveyReport @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title       String
+  dueAt       DateTime
+  isCompleted Boolean      @default(false)
+  isDismissed Boolean      @default(false)
+  emailSent   Boolean      @default(false)
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  @@index([userId, dueAt])
+  @@index([reportId])
+}
+
+model Notification {
+  id        String           @id @default(cuid())
+  userId    String
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reportId  Int?
+  report    SurveyReport?    @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  type      NotificationType @default(SYSTEM)
+  title     String
+  message   String
+  isRead    Boolean          @default(false)
+  createdAt DateTime         @default(now())
+
+  @@index([userId, isRead])
+}
+
+model CustomFieldDefinition {
+  id         String          @id @default(cuid())
+  key        String          @unique
+  label      String
+  fieldType  CustomFieldType
+  options    Json            @default("[]") @db.JsonB
+  isRequired Boolean         @default(false)
+  showInGrid Boolean         @default(true)
+  sortOrder  Int             @default(0)
+  createdAt  DateTime        @default(now())
+  updatedAt  DateTime        @updatedAt
+}
+
+model AuditLog {
+  id        String        @id @default(cuid())
+  reportId  Int?
+  report    SurveyReport? @relation(fields: [reportId], references: [id], onDelete: SetNull)
+  actorId   String?
+  actor     User?         @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  actorName String
+  action    String
+  summary   String
+  changes   Json?         @db.JsonB
+  reason    String?
+  createdAt DateTime      @default(now())
+
+  @@index([reportId])
+  @@index([createdAt])
+}
+
+model BackupRecord {
+  id            String   @id @default(cuid())
+  filename      String
+  format        String
+  triggerType   String
+  recordCount   Int
+  fileSizeBytes Int
+  storagePath   String
+  createdById   String?
+  createdBy     User?    @relation(fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt     DateTime @default(now())
+}
+
+model SystemSetting {
+  key       String   @id
+  value     Json     @db.JsonB
+  updatedAt DateTime @updatedAt
+}
+
+model EmailLog {
+  id             String   @id @default(cuid())
+  recipientEmail String
+  recipientName  String
+  subject        String
+  htmlBody       String
+  category       String
+  status         String
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model CalendarNote {
+  id              String   @id @default(cuid())
+  date            DateTime
+  title           String
+  content         String?
+  color           String   @default("blue")
+  createdByUserId String
+  createdBy       User     @relation(fields: [createdByUserId], references: [id], onDelete: Cascade)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([date])
+  @@index([createdByUserId])
+}
